@@ -1,0 +1,45 @@
+body{
+  margin:20px;
+  font-family:Arial;
+  padding-left:40px;
+}
+header{
+  background:yellow;
+  color:black;
+  text-align:center;
+}
+nav{
+  width:1435px;
+  background:red;
+  height:20px;
+  padding:10px;
+  
+}
+.navbar a{
+  margin:0;
+  display:black;
+  color:black;
+  padding:90px;
+  text-decoration:none;
+}
+.special{
+  text-align:center;
+}
+.section{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  display:inline-block;
+}
+.box img{
+  width:200px;
+  height:200px;
+}
+
