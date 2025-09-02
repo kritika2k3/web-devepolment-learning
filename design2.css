@@ -1,7 +1,8 @@
 body{
-  margin:20px;
+  margin:10px;
   font-family:Arial;
-  padding-left:40px;
+  padding-left:10px;
+
 }
 header{
   background:yellow;
@@ -9,10 +10,11 @@ header{
   text-align:center;
 }
 nav{
-  width:1435px;
+  width:1475px;
   background:red;
   height:20px;
   padding:10px;
+  position:fixed;
   
 }
 .navbar a{

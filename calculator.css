@@ -1,0 +1,41 @@
+body{
+      margin: 0;
+      height: 100vh;                
+      display: flex;                
+      justify-content: center;      
+      align-items: center;          
+      background:white;
+    }
+.calculator{
+      width: 300px;
+      padding: 20px;
+      background: black;
+      border: 2px solid #ccc;
+      text-align: center;
+      border-radius:30px;
+}
+.display{
+   text-align:right;
+    color:white;
+    font-size:2rem;
+    margin-bottom:20px;
+}
+.box1 , .box2 ,.boxC{
+    width:62px;
+    height:52px;
+    border-radius:520px ;
+    margin:5px;
+    border:none;
+    color:white;
+}
+.box1{
+    background-color:rgba(153, 151, 151, 0.853);
+}
+.box2{
+    background-color:rgb(78, 76, 76);
+    
+}
+.boxC{
+    background-color:rgb(227, 151, 9);
+    
+}
